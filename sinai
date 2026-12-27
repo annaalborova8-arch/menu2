@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Синай — меню</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: ivory;          
+            color: darkslategray;             
+            line-height: 1.5;
+        }
+
+        .frame{
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 8px;
+            border: 1px solid goldenrod;      
+        }
+
+        .frame-inner{
+            border: 1px solid goldenrod;      
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        h1{
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-weight: normal;
+            font-size: 60px;
+            margin: 0 0 10px;
+        }
+
+        .divider{
+            color: goldenrod;                 
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        h2{
+            font-family: Georgia, serif;
+            letter-spacing: 6px;
+            font-size: 22px;
+            margin: 40px 0 25px;
+        }
+
+        .row{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .card{
+            border: 1px solid goldenrod;
+            border-radius: 6px;
+            padding: 15px 10px;
+        }
+
+        .card h3{
+            letter-spacing: 2px;
+            font-size: 15px;
+            margin: 0 0 8px;
+        }
+
+        .card p{
+            color: gray;                      
+            font-size: 13px;
+            margin: 0 0 10px;
+        }
+
+        .price{
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        @media (max-width: 900px){
+            .row{
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="frame">
+        <div class="frame-inner">
+            <h1>Меню</h1>
+            <div class="divider">✦</div>
+
+            <h2>БОУЛЫ</h2>
+            <div class="row">
+                <div class="card">
+                    <h3>ФАЛАФЕЛЬ</h3>
+                    <p>Нут с зеленью и кунжутом, булгур, тахини, овощи</p>
+                    <div class="price">450 Р</div>
+                </div>
+                <div class="card">
+                    <h3>ШАВАРМА</h3>
+                    <p>Курица на гриле, хумус, свежие овощи, пита-чипсы</p>
+                    <div class="price">520 Р</div>
+                </div>
+                <div class="card">
+                    <h3>ШАКШУКА</h3>
+                    <p>Яйца в томатном соусе с перцем, кускус, зелень</p>
+                    <div class="price">470 Р</div>
+                </div>
+                <div class="card">
+                    <h3>ГОВЯДИНА</h3>
+                    <p>Тушёная говядина с баклажаном, рис, гранат</p>
+                    <div class="price">590 Р</div>
+                </div>
+            </div>
+
+            <h2>НАПИТКИ</h2>
+            <div class="row">
+                <div class="card">
+                    <h3>ЛИМОНАНА</h3>
+                    <p>Лимонад с мятой и лимоном</p>
+                    <div class="price">180 Р</div>
+                </div>
+                <div class="card">
+                    <h3>ГРАНАТОВЫЙ ФРЕШ</h3>
+                    <p>Свежевыжатый сок граната</p>
+                    <div class="price">250 Р</div>
+                </div>
+                <div class="card">
+                    <h3>КОФЕ С КАРДАМОНОМ</h3>
+                    <p>Кофе по-восточному со специями</p>
+                    <div class="price">190 Р</div>
+                </div>
+                <div class="card">
+                    <h3>ЧАЙ С ТИМЬЯНОМ</h3>
+                    <p>Травяной чай с тимьяном и мёдом</p>
+                    <div class="price">160 Р</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
